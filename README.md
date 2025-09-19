@@ -1,2 +1,1 @@
-# Lab01-ContentRatingApplicationEsmena
-Lab01
+# coding-project-template
