@@ -37,6 +37,16 @@
   .dislike-button:hover {
     background-color: #2980b9;
   }
+  h1{
+    color: #2980b9;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+  i{
+    color: #2980b9;
+  }
+  p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
   
   #reactInfo{
     max-width: 400px;
